@@ -1,0 +1,19 @@
+# weekly-game-digest-java
+
+> Schedule a game backend digest and seed its moderation queue with a layered Java service.
+
+## What this repository proves
+
+User outcome: A copyable Java service shape for scheduling and publishing a weekly game digest during a scheduler migration.
+Use case: gaming-weekly-digest
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `cron.create`
+
+Infrai capabilities used: cron.create, queue.create, queue.publish
+Runnable entry points: see README.md
+Verification sources: `src/test/java/edu/digest/domain/GameDigestServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
